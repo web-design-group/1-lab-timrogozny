@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #000;
+}
+
+header {
+  width: 100%;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background: #fff;
+}
+
+.logo img {
+  width: 160px;
+  height: auto;
+  display: block;
+}
+
+.cart img {
+  width: 100px;
+  height: auto;
+  display: block;
+}
+
+.header-bottom {
+  display: flex;
+  justify-content: center;
+  background: #fff;
+  padding: 8px 0;
+  font-size: 16px;
+}
+
+.header-bottom a {
+  text-decoration: none;
+  color: #000;
+  margin: 0 60px;
+  font-weight: 300;
+}
+
+.header-bottom a:hover {
+  opacity: 0.7;
+}
+
+.promo-image {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.promo-image img {
+  width: 50%;
+  max-width: 600px;
+  height: auto;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+
+.promo-image img:hover {
+  transform: scale(1.03);
+}
+
+.about-block {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #f9f9f9;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.about-text {
+  flex: 1 1 60%;
+  padding-right: 20px;
+}
+
+.about-image {
+  flex: 1 1 35%;
+  text-align: center;
+}
+
+.about-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  display: block;
+}
+.brand-aside {
+  max-width: 300px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin: 20px auto;
+  text-align: center;
+  font-weight: 300;
+}
+
+.brand-aside h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.brand-aside p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+
+figure {
+  text-align: center;
+  margin: 20px 0;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #555;
+}
+
+footer {
+  text-align: center;
+  background: #f5f5f5;
+  padding: 15px;
+  font-size: 14px;
+}
